@@ -72,7 +72,7 @@ pathfinding-optimization/
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/bing-er/pathfinding-optimization.git
-cd pathfinding-iptimization
+cd pathfinding-optimization
 ```
 
 ### 2. Set Up Environment
